@@ -16,10 +16,9 @@ La gestión eficiente de residuos es fundamental para la sostenibilidad ambienta
 
 - `Classifier_training.ipynb`: Notebook principal para entrenamiento y evaluación del modelo.
 - `realtime_classifier.py`: Script para clasificación en tiempo real usando webcam.
-- `propuesta_proyecto_garbage_classification.md`: Documento de propuesta y justificación del proyecto.
 - `requirements.txt`: Lista de dependencias necesarias.
 - `.gitignore`: Archivos y carpetas excluidos del repositorio.
-- `garbage_classification/`: Carpeta con las imágenes del dataset (no incluida en el repositorio por tamaño).
+- `garbage_classification/`: Carpeta con las imágenes del dataset (5.586 imágenes en 7 clases), incluida en el repositorio.
 - `mejor_modelo.pth` y `resnet50_Garbage_final.pth`: Pesos del modelo entrenado (no incluidos en el repositorio).
 
 ## Requisitos del Sistema y Librerías
@@ -35,7 +34,6 @@ La gestión eficiente de residuos es fundamental para la sostenibilidad ambienta
 - Pillow
 - numpy
 - scikit-learn
-- matplotlib
 - tqdm
 
 ## Instalación de Dependencias
@@ -57,7 +55,7 @@ La gestión eficiente de residuos es fundamental para la sostenibilidad ambienta
 
 ## Guía Paso a Paso para Entrenar el Modelo
 
-1. Descarga el dataset desde [Kaggle](https://www.kaggle.com/datasets/mostafaabla/garbage-classification) y colócalo en la carpeta `garbage_classification/`.
+1. Las imágenes ya están en la carpeta `garbage_classification/`. Provienen del dataset público de [Kaggle](https://www.kaggle.com/datasets/mostafaabla/garbage-classification).
 2. Abre y ejecuta el notebook `Classifier_training.ipynb` para:
    - Preprocesar los datos
    - Definir y entrenar el modelo ResNet-50
